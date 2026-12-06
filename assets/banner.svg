@@ -1,0 +1,50 @@
+<svg width="880" height="220" viewBox="0 0 880 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="edge-cv-detection banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#111a26"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#212d3b"/>
+    </pattern>
+  </defs>
+  <rect width="880" height="220" rx="14" fill="url(#bg)"/>
+  <rect width="880" height="220" rx="14" fill="url(#dots)"/>
+
+  <!-- left motif: viewfinder with detection boxes -->
+  <g transform="translate(38,36)">
+    <rect x="0" y="0" width="188" height="148" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+    <!-- viewfinder brackets -->
+    <path d="M10 24 v-14 h14" fill="none" stroke="#58a6ff" stroke-width="3" stroke-linecap="round"/>
+    <path d="M164 10 h14 v14" fill="none" stroke="#58a6ff" stroke-width="3" stroke-linecap="round"/>
+    <path d="M178 124 v14 h-14" fill="none" stroke="#58a6ff" stroke-width="3" stroke-linecap="round"/>
+    <path d="M24 138 h-14 v-14" fill="none" stroke="#58a6ff" stroke-width="3" stroke-linecap="round"/>
+    <!-- detections -->
+    <rect x="22" y="30" width="86" height="70" fill="none" stroke="#3fb950" stroke-width="2.5" rx="3"/>
+    <rect x="22" y="18" width="52" height="15" rx="3" fill="#3fb950"/>
+    <text x="26" y="29.5" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#0d1117" font-weight="bold">bus .84</text>
+    <rect x="118" y="58" width="40" height="76" fill="none" stroke="#3fb950" stroke-width="2.5" rx="3"/>
+    <rect x="118" y="46" width="60" height="15" rx="3" fill="#3fb950"/>
+    <text x="122" y="57.5" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#0d1117" font-weight="bold">person .99</text>
+    <rect x="64" y="88" width="34" height="48" fill="none" stroke="#d29922" stroke-width="2" stroke-dasharray="5 4" rx="3"/>
+    <rect x="64" y="76" width="60" height="14" rx="3" fill="#d29922"/>
+    <text x="67" y="86.5" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#0d1117" font-weight="bold">int8 .91</text>
+    <!-- scan line -->
+    <line x1="4" y1="118" x2="184" y2="118" stroke="#3fb950" stroke-width="1.6" opacity="0.55"/>
+  </g>
+
+  <!-- right: title + pitch + chips -->
+  <text x="268" y="78" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="37" font-weight="bold" fill="#e6edf3">edge-cv-detection</text>
+  <text x="270" y="108" font-family="-apple-system, Segoe UI, Roboto, sans-serif" font-size="15.5" fill="#8b949e">fp32 vs int8 object detection on CPU — real latencies,</text>
+  <text x="270" y="128" font-family="-apple-system, Segoe UI, Roboto, sans-serif" font-size="15.5" fill="#8b949e">honest accuracy&#8211;cost trade-offs, reproducible numbers.</text>
+  <g font-family="ui-monospace, Menlo, monospace" font-size="11.5">
+    <rect x="270" y="148" width="118" height="24" rx="12" fill="#12261d" stroke="#2ea043"/>
+    <text x="329" y="164" text-anchor="middle" fill="#3fb950">SSD MobileNet v1</text>
+    <rect x="396" y="148" width="112" height="24" rx="12" fill="#0c2d3f" stroke="#1f6feb"/>
+    <text x="452" y="164" text-anchor="middle" fill="#58a6ff">ONNX Runtime</text>
+    <rect x="516" y="148" width="82" height="24" rx="12" fill="#2d1a00" stroke="#bb8009"/>
+    <text x="557" y="164" text-anchor="middle" fill="#e3b341">COCO 80</text>
+    <rect x="606" y="148" width="76" height="24" rx="12" fill="#1c1235" stroke="#8957e5"/>
+    <text x="644" y="164" text-anchor="middle" fill="#d2a8ff">CPU-only</text>
+  </g>
+</svg>

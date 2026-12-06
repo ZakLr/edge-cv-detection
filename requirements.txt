@@ -1,4 +1,5 @@
 numpy==2.5.5
-opencv-python-headless==5.1.0.*
+opencv-python-headless==5.1.0.95
 onnxruntime==1.32.0
 onnx==1.23.2
+pillow==13.0.0
